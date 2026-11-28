@@ -47,18 +47,6 @@
             "top_p": 1.0,
             "top_k": 0,
             "min_p": 0.0
-          },
-          "inputLimits": {
-            "images": {
-              "resize": {
-                "maxWidth": 1024,
-                "maxHeight": 1024,
-                "maxBytes": 2000000,
-                "jpegQuality": 85
-              },
-              "maxPerMessage": 1,
-              "maxPerRequest": 2
-            }
           }
         }
       ]
