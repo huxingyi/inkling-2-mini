@@ -53,7 +53,7 @@
               "resize": {
                 "maxWidth": 1024,
                 "maxHeight": 1024,
-                "maxBytes": 800000,
+                "maxBytes": 2000000,
                 "jpegQuality": 85
               },
               "maxPerMessage": 1,
