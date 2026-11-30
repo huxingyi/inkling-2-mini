@@ -38,7 +38,7 @@ Needs: Apple Silicon Mac, ~25 GB free disk, Node.js 22.19+ (nvm is used if prese
 
 | Path | Purpose |
 |---|---|
-| `scripts/setup.sh` | Rebuilds llama.cpp (Unsloth build `b12776-mix-ef2df21`), the model and Pi 1.6.1 |
+| `scripts/setup.sh` | Rebuilds llama.cpp (Unsloth build `b12827-mix-034de92`), the model and Pi 1.7.0 |
 | `scripts/start-server.sh` | `llama-server` on 127.0.0.1:8080, tuned for 16 GB |
 | `scripts/download-model.sh` | Downloads a GGUF from `ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF`, verifies SHA-256; `VISION=0` downloads only the LLM GGUF; default fetches the mmproj projector (`mmproj-Inkling-2-Mini-BF16.gguf`, ~640 MB) alongside it |
 | `scripts/verify.sh` | Smoke test |

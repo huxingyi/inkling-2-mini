@@ -10,10 +10,10 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 ROOT="$(pwd)"
 
-TAG="b12776-mix-ef2df21"
+TAG="b12827-mix-034de92"
 ASSET="llama-${TAG}-bin-macos-arm64.tar.gz"
 URL="https://github.com/unslothai/llama.cpp/releases/download/${TAG}/${ASSET}"
-SHA256="e64e3dc64b31ea5cbf8f9bd965b8074371f5fe9a884e40d0b9f94618e253518d"
+SHA256="197c5216dcb69bcd4e14fb9172495fec4432e438b180a0b687ee91f82c3c9156"
 PI_VERSION="1.7.0"; PKG="@earendil-works/pi-coding-agent"; NODE_MIN="22.19.0"
 PI_PREFIX="$ROOT/pi/node"
 
