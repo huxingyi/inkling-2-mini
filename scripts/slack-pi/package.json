@@ -1,0 +1,16 @@
+{
+  "name": "slack-pi-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bridge.mjs",
+    "cli": "node cli.mjs"
+  },
+  "dependencies": {
+    "@slack/bolt": "^5.1.0",
+    "@slack/socket-mode": "^3.2.0",
+    "@slack/web-api": "^8.5.0",
+    "dotenv": "^18.0.10"
+  }
+}
